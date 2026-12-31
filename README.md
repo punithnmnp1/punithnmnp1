@@ -3,13 +3,13 @@
 **C# / .NET Developer · WPF · PostgreSQL**  
 Bengaluru, India · Open to full-time developer roles
 
-I build Windows desktop applications with C# and WPF. At Calculus Systems, I built interfaces for managing PostgreSQL records and worked on computer vision tools in Python.
+I build C# applications for the web and Windows desktop. At Calculus Systems, I spent my first year as an intern and then moved into a trainee role. My work included WPF modules, PostgreSQL queries and reports, testing and debugging.
 
 [Try the rental calculator](https://punithnmnp1.github.io/Portfolio/index.html#projects) · [Read the C# source](https://github.com/punithnmnp1/Car_Rental_System/blob/main/Quote.cs) · [LinkedIn](https://www.linkedin.com/in/punith-kumar-n-b4780a222/)
 
 ## Current work
 
-As a NATS apprentice at BPCL, I built **Retail Traffic Insights** to compare approaching traffic with outlet entries. The application is in testing. [Read the public case study](https://punithnmnp1.github.io/Portfolio/index.html#bpcl).
+As a NATS apprentice at BPCL, I built **Retail Traffic Insights** using C#, ASP.NET Core MVC and PostgreSQL. It supports outlet search, interactive maps, sales comparisons and Excel and PDF report exports. The application is in testing. [Read the public case study](https://punithnmnp1.github.io/Portfolio/index.html#bpcl).
 
 ## Public projects
 
