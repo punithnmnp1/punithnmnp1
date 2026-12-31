@@ -1,13 +1,21 @@
-- 👋 Hi, I’m Punith.
-- 👀 I’m interested in coding.
-- 🌱 I’m currently learning WPF.
-- 💞️ I’m looking to collaborate on C# and .Net Technologies.
-- 🗃️ Portfolio:https://punithnmnp1.github.io/Portfolio/
-- 📫linlkedIn: https://www.linkedin.com/messaging/thread/2-M2EzMjE1MGItNWE1ZS00YWFjLTgyMDMtYjhlYjE3YTYxNjA5XzAxMA==/
-- 📫Gmail:punithnmnp@gmail.com
-- ⚡ Fun fact: I like to learn about the changes which intercept the technologies..
+# Punith Kumar N
 
-<!---
-punithnmnp1/punithnmnp1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**C# and .NET developer · Bengaluru, India**
+
+I build Windows desktop applications with WPF and PostgreSQL. At Calculus Systems, I worked on data entry and editing workflows and built Python tools to estimate object distance with OpenCV and YOLO.
+
+I am currently a NATS apprentice at BPCL and looking for a full-time C#/.NET developer role.
+
+[Portfolio](https://punithnmnp1.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/punith-kumar-n-b4780a222/)
+
+## Selected projects
+
+| Project | What to look at |
+| --- | --- |
+| [Car rental](https://github.com/punithnmnp1/Car_Rental_System) | A C# pricing tool with JSON output alongside the original C++ booking application |
+| [Camera calibration](https://github.com/punithnmnp1/cameraCalibration) | OpenCV calibration, YOLO detection and distance estimates for known objects |
+| [Airline reservations](https://github.com/punithnmnp1/Airlines_Management_System) | PHP and MySQL booking lookup with parameter binding |
+| [Heart disease classification](https://github.com/punithnmnp1/heart-disease-xgboost) | An educational XGBoost experiment with a held-out test set and baseline |
+| [Recipe search](https://github.com/punithnmnp1/Food_Recipe_App) | Android Java source for searching recipes and viewing cooking steps |
+
+**Education** · B.E. in Information Science, SJB Institute of Technology, Bengaluru, 2024
